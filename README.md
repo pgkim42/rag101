@@ -77,6 +77,7 @@ cp .env.example .env
 | `.venv/bin/python -m labs.embedding_steps` | 문장이 384개가 되는 다섯 단계를 직접 밟기, 임베딩이 약한 곳 | [C](guide/C-vectors.md) |
 | `.venv/bin/python -m labs.score_fusion` | 실제 점수 분포, 섞는 방법별 결과, 단계별 지연 시간 | [D](guide/D-retrieval.md), [F](guide/F-evaluation.md) |
 | `.venv/bin/python -m labs.injection` | 검색 문서 속 지시를 생성 모델이 따르는지 (`--skip-llm`이면 키 없이 프롬프트만) | [E](guide/E-grounding.md) |
+| `.venv/bin/python -m labs.grounding_check` | 정답 문서를 넣거나 빼고, 초안의 인용 근거를 검증 | [E](guide/E-grounding.md#69-답변을-내보내기-전에-인용-검증하기) |
 | `.venv/bin/python -m labs.embedding_map` | 384차원 임베딩을 2차원 지도와 유사도 표로 그린다 (`guide/img/`) | [2](guide/02-embedding.md) |
 | `.venv/bin/python -m labs.evaluate` | 세 검색 방식의 Hit@1, Recall@3/5, MRR과 문항별 순위 | [4](guide/04-evaluation.md) |
 | `.venv/bin/python -m labs.chunking` | 긴 문서를 쪼개는 방식 10가지의 검색 결과 | [5](guide/05-chunking.md) |
@@ -88,7 +89,7 @@ cp .env.example .env
 retrieve.py          검색과 채점 (임베딩 캐시, dense·hybrid·rerank, --check)
 bm25.py              두 글자 조각 BM25 (라이브러리 없이 공식만)
 answer.py            증강과 생성
-labs/                모델을 쓰는 공부용 실험 7개
+labs/                모델을 쓰는 공부용 실험 8개
 labs/basics/         표준 라이브러리만 쓰는 기초 실습 8개 (종합 실습 참고 답안은 solutions/)
 guide/               교재 (기초 A~G장, 실측 1~7장, 1장 보충, 해설은 guide/answers/, 그림은 guide/img/)
 docs/ko/, docs/en/   코퍼스 15편 (공부용 한국어 번역, 영어 원문)
